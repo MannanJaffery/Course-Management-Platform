@@ -55,7 +55,7 @@ cp .env.example .env          # add your Stripe secret key (test mode)
 node index.js                 # http://localhost:5000
 ```
 
-The deployed payment API URL is set in `src/components/payment.jsx`, and the CORS origin is set in `backend/index.js`. Point both at your own deployment or at `http://localhost:5000` and `http://localhost:5173` when running locally. Use Stripe test keys and the test card `4242 4242 4242 4242`.
+The deployed payment API URL is set in `src/components/payment.jsx`, and the CORS origin is set in `backend/index.js`. Point both at your own deployment or at `http://localhost:5000` and `http://localhost:5173` when running locally. The Stripe publishable key (a public, test-mode key) is set in `src/App.jsx`. Use Stripe test keys and the test card `4242 4242 4242 4242`.
 
 | Variable | Where | Purpose |
 | --- | --- | --- |
